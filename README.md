@@ -1,6 +1,6 @@
 # Novel Granular-Ball-Based Kernel Extreme Learning Machine for Robust Classification
 
-MATLAB implementation of the Granular-Ball Kernel Extreme Learning Machine (GB-KELM), developed for the research work of the same title.
+MATLAB implementation of the Granular-Ball Kernel Extreme Learning Machine (GB-KELM).
 
 ## Method
 
